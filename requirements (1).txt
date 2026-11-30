@@ -1,0 +1,7 @@
+streamlit
+yfinance
+scipy
+seaborn
+matplotlib
+pandas
+numpy
